@@ -18,7 +18,6 @@ Explore the live IDIP dashboard:
 This is an experimental live demonstration powered by simulated industrial data.
 
 Note: The dashboard currently supports HTTP only. Please use "http://" instead of "https://" when accessing the demo.
----
 
 ## Overview
 

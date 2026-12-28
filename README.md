@@ -11,11 +11,9 @@ The project brings together OPC UA-based data acquisition, industrial data proce
 ---
 ## Live Demo
 
-Explore the live IDIP dashboard:
+**Dashboard:** http://46.249.98.135:5173/
 
-**[Open IDIP Dashboard](http://46.249.98.135:5173/)**
-
-Note: This is an experimental demonstration using simulated industrial data.
+This is a live experimental demonstration powered by simulated industrial data.
 ---
 
 ## Overview

@@ -1,0 +1,61 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+
+# Python backups
+*.bak
+*.backup
+*.old
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Logs and runtime data
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Embedded Git repositories
+**/.git/
+
+# Test and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database backups
+postgres/backups/
+
+# External OPC UA server source (not redistributed)
+opc-ua-demo-server/

@@ -1,0 +1,42 @@
+services:
+  opcua-collector:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: idip-opcua-collector
+
+    restart: unless-stopped
+    init: true
+
+    env_file:
+      - ../postgres/.env
+
+    environment:
+      OPC_UA_URL: opc.tcp://opcua-server:4840/opcua/server/
+      POLL_INTERVAL: "1"
+      NODES_CONFIG: /app/nodes.json
+      LOG_LEVEL: INFO
+      PGHOST: postgres
+      PGPORT: "5432"
+
+    volumes:
+      - idip-collector-spool:/var/lib/idip-spool
+
+    networks:
+      - idip-network
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+networks:
+  idip-network:
+    external: true
+    name: idip-network
+
+volumes:
+  idip-collector-spool:
+    name: idip-collector-spool

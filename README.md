@@ -14,6 +14,7 @@ The project brings together OPC UA-based data acquisition, industrial data proce
 **Dashboard:** http://46.249.98.135:5173/
 
 This is a live experimental demonstration powered by simulated industrial data.
+
 Note: This demo is currently accessible via HTTP only. Please make sure to use "http://" (not "https://") when opening the dashboard.
 ---
 
